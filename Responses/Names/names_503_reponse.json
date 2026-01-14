@@ -1,0 +1,9 @@
+{
+  "statusCode": 503,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "message": "names_503_reponse"
+  }
+}

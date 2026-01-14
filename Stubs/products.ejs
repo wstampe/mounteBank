@@ -1,0 +1,19 @@
+{
+            "port": 4546,
+            "protocol": "http",
+            "stubs": [
+                {
+                    "predicates": [
+                        {
+                            "matches" : {
+                                "path": "/PS4",
+                                "method": "GET"
+                            }
+                        }
+                    ],
+                    "responses": [
+                        { "inject": "<%- stringify(filename, 'Scripts/Products/ProductsApi.js') %>" }
+                    ]
+                }
+            ]
+        }

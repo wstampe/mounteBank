@@ -1,0 +1,9 @@
+{
+  "statusCode": 500,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "message": "names_500_reponse"
+  }
+}

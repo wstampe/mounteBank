@@ -1,0 +1,46 @@
+{
+            "port": 4545,
+            "protocol": "http",
+            "stubs": [
+                {
+                    "predicates": [
+                        {
+                            "matches" : {
+                                "path": "/dummy",
+                                "method": "GET"
+                            }
+                        }
+                    ],
+                    "responses": [
+                        { "inject": "<%- stringify(filename, 'Scripts/Names/dummyApi.js') %>" }
+                    ]
+                },
+                {
+                    "predicates": [
+                        {
+                            "matches" : {
+                                "path": "/names_error",
+                                "method": "GET"
+                            }
+                        }
+                    ],
+                    "responses": [
+                        { "inject": "<%- stringify(filename, 'Scripts/Names/namesErrorApi.js') %>" }
+                    ]
+                },
+                 {
+                     "predicates": [
+                         {
+                             "matches" : {
+                                 "path": "/names_mapper",
+                                 "method": "POST",
+                                 "body": {"name":["[^/]+"]}
+                             }
+                         }
+                     ],
+                     "responses": [
+                         { "inject": "<%- stringify(filename, 'Scripts/Names/namesMapperTestApi.js') %>" }
+                     ]
+                 }
+            ]
+        }

@@ -1,0 +1,17 @@
+{
+  "name": "mounteBank",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/wstampe/mounteBank.git",
+  "author": "Warren Stampe",
+  "license": "MIT"
+  "scripts": {
+    "start": "mb --configfile imposters.ejs",
+    "mock": "mb --configfile imposters.ejs --loglevel debug",
+    "new_script": "mb --port 3000 --allowInjection --pidfile mb.pid --configfile imposters.ejs"
+  },
+  "dependencies": {
+    "mountebank": "^2.9.1",
+    "node-fetch": "2.0.0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "NamesMatcher": [
+    {
+      "name": "warren",
+      "StatusCode": "200",
+      "ResponseFile": "Responses/Names/warren_response.json"
+    },
+    {
+      "name": "sally",
+      "StatusCode": "200",
+      "ResponseFile": "Responses/Names/sally_response.json"
+    },
+    {
+      "name": "names_400_reponse",
+      "StatusCode": "400",
+      "ResponseFile": "Responses/Names/names_400_reponse.json"
+    },
+    {
+      "name": "names_500_reponse",
+      "StatusCode": "500",
+      "ResponseFile": "Responses/Names/names_500_reponse.json"
+    }
+  ]
+}
